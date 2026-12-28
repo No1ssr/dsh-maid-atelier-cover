@@ -1,0 +1,10 @@
+# Dependencies (the @deepseek-ai/schemastery peer comes from the DSH profile)
+node_modules/
+
+# Local scratch: verification screenshots, per-machine configs with personal image paths
+.scratch/
+
+# Local logs and OS junk
+*.log
+.DS_Store
+Thumbs.db

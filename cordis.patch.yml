@@ -1,0 +1,6 @@
+# maid-atelier cover bundle patch: one row whose Host half serves the images and
+# whose Client half rewrites the skin's backdrop and portraits.
+- insert:
+    - id: maid-atelier-cover
+      name: 'dsh-maid-atelier-cover'
+      config: {}
